@@ -1,0 +1,3 @@
+def cutoff_ratio(V3, V2):
+    """Cut-off Ratio: rho = V3 / V2"""
+    return V3 / V2

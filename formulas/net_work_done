@@ -1,0 +1,3 @@
+def net_work(Qin, Qout):
+    """Net Work Done"""
+    return Qin - Qout

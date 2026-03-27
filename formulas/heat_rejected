@@ -1,0 +1,3 @@
+def heat_rejected(Cv, T4, T1):
+    """Heat Rejected: Qout = Cv * (T4 - T1)"""
+    return Cv * (T4 - T1)

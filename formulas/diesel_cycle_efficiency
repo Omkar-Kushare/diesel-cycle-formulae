@@ -1,0 +1,3 @@
+def diesel_efficiency(r, rho, gamma):
+    """Efficiency of Diesel Cycle"""
+    return 1 - (1 / (r ** (gamma - 1))) * ((rho ** gamma - 1) / (gamma * (rho - 1)))

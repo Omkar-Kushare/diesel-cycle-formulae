@@ -1,0 +1,3 @@
+def mean_effective_pressure(W_net, Vs):
+    """Mean Effective Pressure"""
+    return W_net / Vs
